@@ -1,0 +1,127 @@
+.carritoContainer {
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+h3 {
+    display: flex;
+    margin-top: 20px;
+    color: #565656;
+    justify-content: center;
+}
+
+.carritoList {
+    list-style: none;
+    padding: 0;
+}
+
+.carritoItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+    font-size: 1.1rem;
+}
+
+.espacioBotones {
+    display: flex;
+    gap: 15px;
+}
+
+.botonEliminar {
+    background-color: #ff4d4f;
+    color: white;
+    font-weight: bold;
+    border: none;
+    height: 35px;
+    width: 80px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.botonEliminar:hover {
+    background-color: #a62725;
+}
+
+.botonesCantidad {
+    background-color: #8c99de;
+    color: white;
+    font-weight: 800;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.90rem;
+    transition: background-color 0.2s ease;
+}
+
+.botonesCantidad:hover {
+    background-color: #7080b8;
+}
+
+.casilla {
+    width: 30px;
+}
+
+.precioTotal {
+    font-size: 1.2rem;
+    text-align: right;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+.botonPagar {
+    background-color: #8c99de;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.botonPagar:hover {
+    background-color: #7080b8;
+}
+
+.accionesCarrito {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    padding-top: 20px;
+}
+
+.botonVaciar {
+    background-color: transparent;
+    color: #ff4d4f;
+    border: 1px solid #ff4d4f;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.botonVaciar:hover {
+    background-color: #ff4d4f;
+    color: white;
+}
+
+.seccionPagar {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+.seccionPagar .precioTotal {
+  margin-top: 0;
+  padding-top: 0;
+}

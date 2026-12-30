@@ -1,0 +1,150 @@
+.contenedorLogin {
+    max-width: 400px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.formularioLogin {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.inputLogin {
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #cccccc;
+}
+
+.mensajeError {
+    color: #ff4d4f;
+}
+
+.botonLogin {
+    padding: 12px;
+    background-color: #8c99de;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botonLogin:hover {
+    background-color: #7a86c9;
+}
+
+.botonLogin:disabled {
+    background-color: #b6b6b6;
+    cursor: not-allowed;
+}
+
+.añadido {
+    position: fixed;
+    bottom: 93%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #aefbb6;
+    color: #0d6500;
+    padding: 15px 25px;
+    border-radius: 8px;
+    z-index: 1000;
+    animation: aparecerYDesaparecer 2s;
+}
+
+@keyframes aparecerYDesaparecer {
+    0% {
+        transform: translate(-50%, -50px);
+        opacity: 0;
+    }
+
+    10% {
+        transform: translate(-50%, 0px);
+        opacity: 1;
+    }
+
+    90% {
+        transform: translate(-50%, 0px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translate(-50%, 50px);
+        opacity: 0;
+    }
+}
+
+.casilla {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.casillatexto {
+    font-size: 0.9rem;
+    color: #555555;
+}
+
+.contenedorPassword {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.contenedorPassword input {
+    width: 100%;
+    padding-right: 40px;
+}
+
+.botonOjo {
+    position: absolute;
+    right: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #666666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+}
+
+.botonOjo:hover {
+    color: #8c99de;
+}
+
+.indicadorPassword {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: -8px;
+}
+
+.barraFuerzaFondo {
+    flex: 1;
+    height: 6px;
+    background-color: #e6e6e6;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.barraFuerzaRelleno {
+    height: 100%;
+    border-radius: 3px;
+}
+
+.textoFuerza {
+    font-size: 0.8rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.textoCoincidencia {
+    font-size: 0.85rem;
+    margin-top: -8px;
+    text-align: left;
+}

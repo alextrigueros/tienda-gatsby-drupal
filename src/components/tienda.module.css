@@ -1,0 +1,270 @@
+.searchContainer {
+    margin: 30px auto;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.searchInput {
+    width: 80%;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 30px;
+}
+
+.xButton {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    color: #868484;
+    font-size: 1.4rem;
+    background-color: transparent;
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 30%;
+    cursor: pointer;
+    margin-left: 10px;
+    position: absolute;
+    right: 10%;
+}
+
+.xButton:hover {
+    color: #3d3d3d;
+}
+
+.ordenContainer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    margin: 0 0 20px;
+}
+
+.tiendaLayout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.barraFiltros {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #f8f9fa;
+    border: 1px solid #eeeeee;
+    border-radius: 8px;
+    padding: 20px;
+    position: sticky;
+    top: 20px;
+    box-sizing: border-box;
+}
+
+.columnaProductos {
+    flex: 1;
+    min-width: 0;
+}
+
+.filtrosCabeceraGeneral {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.filtrosCabeceraGeneral h3 {
+    margin: 0;
+}
+
+.filtroDesplegable {
+    border-bottom: 1px solid #e6e6e6;
+    padding: 14px 0;
+}
+
+.filtroCabecera {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #000000;
+    cursor: pointer;
+}
+
+.filtroFlecha {
+    font-size: 0.75rem;
+    color: #000000;
+    transition: transform 0.2s ease;
+    transform: rotate(0deg);
+}
+
+.filtroContenido {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.filtroOpcion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    color: #000000;
+    cursor: pointer;
+}
+
+.limpiarFiltros {
+    background: none;
+    border: none;
+    color: #8c99de;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.9rem;
+    padding: 0;
+}
+
+.limpiarFiltros:hover {
+    color: #7080b8;
+}
+
+.ordenLabel {
+    font-size: 0.95rem;
+    color: #565656;
+}
+
+.selectOrden {
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 20px;
+    background-color: white;
+    cursor: pointer;
+    outline: none;
+}
+
+.selectOrden:focus {
+    border-color: #8c99de;
+}
+
+.rangoPrecioContenedor {
+    padding: 4px 0 6px;
+}
+
+.rangoPrecioValores {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 14px;
+}
+
+.rangoPrecioPista {
+    position: relative;
+    height: 4px;
+    background-color: #e0e0e0;
+    border-radius: 2px;
+    margin: 0 8px;
+}
+
+.rangoPrecioRelleno {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background-color: #8c99de;
+    border-radius: 2px;
+}
+
+.rangoPrecioInput {
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    width: calc(100% + 16px);
+    height: 20px;
+    margin: 0;
+    background: transparent;
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: none;
+}
+
+.rangoPrecioInput::-webkit-slider-runnable-track {
+    background: transparent;
+}
+
+.rangoPrecioInput::-moz-range-track {
+    background: transparent;
+}
+
+.rangoPrecioInput::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #8c99de;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+.rangoPrecioInput::-moz-range-thumb {
+    pointer-events: auto;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #8c99de;
+    border: 2px solid white;
+    cursor: pointer;
+}
+
+   .paginacion {
+       display: flex;
+       flex-wrap: wrap;
+       align-items: center;
+       justify-content: center;
+       gap: 8px;
+       margin: 30px 0 10px;
+   }
+
+   .paginacionBoton {
+       min-width: 40px;
+       height: 40px;
+       padding: 0 14px;
+       font-size: 0.95rem;
+       color: #333333;
+       background-color: white;
+       border: 2px solid #e0e0e0;
+       border-radius: 20px;
+       cursor: pointer;
+   }
+
+   .paginacionBoton:hover:not(:disabled) {
+       border-color: #8c99de;
+   }
+
+   .paginacionBoton:disabled {
+       color: #aaaaaa;
+       cursor: not-allowed;
+   }
+
+   .paginacionActiva {
+       background-color: #8c99de;
+       border-color: #8c99de;
+       color: white;
+       font-weight: bold;
+   }
